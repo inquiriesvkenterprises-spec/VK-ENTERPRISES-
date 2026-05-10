@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>VK ENTERPRISES | Corporate Solutions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f5f7fb;
+      color:#1f2937;
+      line-height:1.7;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      width:100%;
+      background:#0f172a;
+      padding:18px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav h2{
+      color:#fff;
+      font-size:24px;
+      letter-spacing:1px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      color:#fff;
+      text-decoration:none;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      min-height:90vh;
+      background:
+      linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.85)),
+      url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1400');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:#fff;
+      padding:20px;
+    }
+
+    .hero-content{
+      max-width:850px;
+    }
+
+    .hero h1{
+      font-size:58px;
+      margin-bottom:20px;
+      line-height:1.2;
+    }
+
+    .hero p{
+      font-size:20px;
+      color:#dbeafe;
+      margin-bottom:35px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:#0ea5e9;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      margin:10px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    .btn:hover{
+      background:#0284c7;
+      transform:translateY(-3px);
+    }
+
+    .btn-outline{
+      background:transparent;
+      border:2px solid #fff;
+    }
+
+    .btn-outline:hover{
+      background:#fff;
+      color:#0f172a;
+    }
+
+    /* SECTION */
+
+    section{
+      padding:80px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:38px;
+      color:#0f172a;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#64748b;
+    }
+
+    /* ABOUT */
+
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .about-text h3{
+      font-size:32px;
+      margin-bottom:20px;
+      color:#0f172a;
+    }
+
+    .about-text p{
+      margin-bottom:15px;
+      color:#475569;
+    }
+
+    /* SERVICES */
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .service-card{
+      background:#fff;
+      padding:30px;
+      border-radius:18px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .service-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .service-card h3{
+      margin-bottom:15px;
+      color:#0284c7;
+    }
+
+    .service-card p{
+      color:#64748b;
+      font-size:15px;
+    }
+
+    /* EXPERIENCE */
+
+    .experience{
+      background:#0f172a;
+      color:#fff;
+      text-align:center;
+      border-radius:20px;
+      padding:60px 30px;
+    }
+
+    .experience h2{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .experience p{
+      color:#cbd5e1;
+      max-width:800px;
+      margin:auto;
+    }
+
+    /* CONTACT */
+
+    .contact-box{
+      background:#fff;
+      padding:50px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      text-align:center;
+    }
+
+    .contact-box h2{
+      margin-bottom:25px;
+      color:#0f172a;
+    }
+
+    .contact-box p{
+      margin:12px 0;
+      color:#475569;
+      font-size:18px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#020617;
+      color:#cbd5e1;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero h1{
+        font-size:38px;
+      }
+
+      .hero p{
+        font-size:17px;
+      }
+
+      .section-title h2{
+        font-size:30px;
+      }
+
+      .about-text h3{
+        font-size:26px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <h2>VK ENTERPRISES</h2>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Professional Corporate Solutions For Modern Businesses</h1>
+
+      <p>
+        Facility Management | HR Support | Security Services |
+        Corporate Travel | CCTV Installation | Office Solutions
+      </p>
+
+      <a href="https://wa.me/918698389986" class="btn">
+        Contact on WhatsApp
+      </a>
+
+      <a href="#services" class="btn btn-outline">
+        Explore Services
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about">
+
+    <div class="section-title">
+      <h2>About VK ENTERPRISES</h2>
+      <p>Trusted Corporate Support & Business Solutions</p>
+    </div>
+
+    <div class="about">
+
+      <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200" alt="Office">
+
+      <div class="about-text">
+
+        <h3>15+ Years of Professional Experience</h3>
+
+        <p>
+          VK ENTERPRISES provides complete corporate and business support
+          solutions across Administration, Facility Management, HR Coordination,
+          Security Services, Corporate Travel, Office Setup, and Compliance Support.
+        </p>
+
+        <p>
+          We focus on professional service, timely execution,
+          quality operations, and long-term business relationships.
+        </p>
+
+        <a href="#contact" class="btn">
+          Get Free Consultation
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="services">
+
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Professional Services For Corporate & Industrial Clients</p>
+    </div>
+
+    <div class="services">
+
+      <div class="service-card">
+        <h3>Facility Management</h3>
+        <p>
+          Complete office facility and maintenance management solutions.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Corporate Security</h3>
+        <p>
+          Security manpower and professional guarding services.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>CCTV Installation</h3>
+        <p>
+          CCTV setup and surveillance solutions for offices and homes.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Visa Services</h3>
+        <p>
+          Business visa support and documentation services.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Corporate Travel</h3>
+        <p>
+          Business and seasonal travel planning support.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Office Furniture</h3>
+        <p>
+          Customized office furniture and workstation solutions.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE -->
+
+  <section id="experience">
+
+    <div class="experience">
+
+      <h2>15+ Years Industry Experience</h2>
+
+      <p>
+        Experienced in Operations, Administration, HR Coordination,
+        Vendor Management, Corporate Compliance,
+        Office Setup, and Facility Management Services.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+
+    <div class="contact-box">
+
+      <h2>Contact Us</h2>
+
+      <p>📍 Pune, Maharashtra, India</p>
+
+      <p>📞 +91 8698389986</p>
+
+      <p>📧 vkenterprises@email.com</p>
+
+      <p>🕒 Monday - Saturday | 9 AM - 7 PM</p>
+
+      <a href="https://wa.me/918698389986" class="btn">
+        Send WhatsApp Message
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 VK ENTERPRISES | All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+</html>
